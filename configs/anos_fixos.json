@@ -1,0 +1,34 @@
+{
+  "_descricao": "FIXED and UNCHANGEABLE years of the GKI series: 2024 = baseline year (rescale thresholds) and 2025. The ZIP update never recalculates or writes in these folders: it starts from them. The *_resc.tif and *_rec.tif rasters are protected (read-only) and checked by MD5 (fixos_manifesto.json) before each update. 'zonas' = zones summarised in the report (states and mineral provinces).",
+  "base_dados": "C:/YOUR_PATH/ICG BR",
+  "fixos": [
+    {
+      "ano": 2024,
+      "rotulo": "2024",
+      "sufixo": "24",
+      "pasta": "${BASE}/ICG_2026/ICG_26_resultados/ICG_2024_base",
+      "config": "${CFG}/icg_2024_baseline.json"
+    },
+    {
+      "ano": 2025,
+      "rotulo": "2025",
+      "sufixo": "25",
+      "pasta": "${BASE}/ICG_2026/ICG_26_resultados/ICG_2025",
+      "config": "${CFG}/icg_2025.json"
+    }
+  ],
+  "zonas": [
+    {
+      "nome": "UF",
+      "rotulo": "UF",
+      "path": "${BASE}/2024/ICG_2024_V3/ICG_2024_V3.gdb/UF_BR",
+      "campo": "UF"
+    },
+    {
+      "nome": "Provincias_minerais",
+      "rotulo": "Província mineral",
+      "path": "${BASE}/ICG_2026/Provincias_Minerais_Brasil_2026.shp",
+      "campo": "PROV"
+    }
+  ]
+}

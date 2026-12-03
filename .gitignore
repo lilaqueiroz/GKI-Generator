@@ -1,0 +1,22 @@
+# Results and data (large files, not uploaded to GitHub)
+*.tif
+!referencia/snap_raster.tif
+*.tfw
+!referencia/snap_raster.tfw
+*.ovr
+!referencia/snap_raster.tif.ovr
+*.aux.xml
+!referencia/snap_raster.tif.aux.xml
+*.zip
+*.gdb/
+*.shp
+*.gpkg
+*.xlsx
+*.pdf
+saidas/
+_dados_zip/
+_tmp*/
+configs/fixos_manifesto.json
+# Python cache
+__pycache__/
+*.pyc

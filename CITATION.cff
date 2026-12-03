@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use the GKI Generator, please cite the article below."
+title: "GKI Generator – Geoscientific Knowledge Index of Brazil"
+type: software
+license: MIT
+authors:
+  - family-names: Queiroz
+    given-names: Lila Costa
+    orcid: "https://orcid.org/0000-0002-6474-1073"
+    affiliation: "Geological Survey of Brazil (SGB)"
+repository-code: "https://github.com/lilaqueiroz/GKI-Generator"
+keywords:
+  - geoscience
+  - knowledge index
+  - GIS
+  - QGIS
+  - ArcGIS Pro
+  - Brazil
+preferred-citation:
+  type: article
+  title: "The Geoscientific Knowledge Index (GKI): a composite indicator for mapping geoscience data density in Brazil"
+  authors:
+    - family-names: Queiroz
+      given-names: Lila Costa
+      orcid: "https://orcid.org/0000-0002-6474-1073"
+    - family-names: Almeida
+      given-names: Rogério Celestino de
+      orcid: "https://orcid.org/0000-0002-8701-9622"
+    - family-names: Gaia
+      given-names: Sulsiene Souza
+      orcid: "https://orcid.org/0000-0002-0679-0643"
+    - family-names: Ferreira
+      given-names: Marcos Vinícius
+      orcid: "https://orcid.org/0000-0001-5213-0825"
+  journal: "Journal of the Geological Survey of Brazil"
+  volume: 9
+  issue: "SI3"
+  year: 2026
+  doi: "10.29396/jgsb.2026.v9.SI3.11"

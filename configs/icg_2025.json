@@ -1,0 +1,171 @@
+{
+  "_descricao": "GKI 2025 - FIXED YEAR. Cumulative data (2024 + 2025) with the fixed thresholds of the 2024 baseline and no regression relative to 2024. Values above the ceiling = 10.",
+  "ano": 2025,
+  "sufixo": "25",
+  "base_dados": "C:/YOUR_PATH/ICG BR",
+  "saida": "${BASE}/ICG_2026/ICG_26_resultados/ICG_2025",
+  "nao_regressao": true,
+  "anterior": {
+    "IGE": "${BASE}/ICG_2026/ICG_26_resultados/ICG_2024_base/ige_24_resc.tif",
+    "IIG": "${BASE}/ICG_2026/ICG_26_resultados/ICG_2024_base/iig_24_resc.tif",
+    "IGF": "${BASE}/ICG_2026/ICG_26_resultados/ICG_2024_base/igf_24_resc.tif",
+    "IGQ": "${BASE}/ICG_2026/ICG_26_resultados/ICG_2024_base/igq_24_resc.tif",
+    "IRM": "${BASE}/ICG_2026/ICG_26_resultados/ICG_2024_base/irm_24_resc.tif",
+    "ICG": "${BASE}/ICG_2026/ICG_26_resultados/ICG_2024_base/icg_24_resc.tif"
+  },
+  "reaproveitar": {
+    "IIG": "${BASE}/ICG_2026/ICG_26_resultados/ICG_2024_base/iig_24_resc.tif"
+  },
+  "IGE": {
+    "classes": {
+      "2_5M": 1,
+      "1M": 1,
+      "500K": 2,
+      "250K": 3,
+      "100K": 4,
+      "25_50K": 5
+    },
+    "fontes": [
+      {
+        "path": "${BASE}/2024/Dados/Mapeamento_Geologico/mapeamento_geologico.shp",
+        "campo": "ESCALA",
+        "mapa": {
+          "25000": "25_50K",
+          "50000": "25_50K",
+          "100000": "100K",
+          "250000": "250K",
+          "500000": "500K",
+          "1000000": "1M"
+        }
+      },
+      {
+        "path": "${BASE}/ICG_2025/GEOLOGIA_2025/Publi_100k_2025.shp",
+        "classe": "100K"
+      },
+      {
+        "path": "${BASE}/ICG_2025/GEOLOGIA_2025/Publi_250k_2025.shp",
+        "classe": "250K"
+      },
+      {
+        "classe": "2_5M",
+        "todo_territorio": true,
+        "_nota": "Geological Map of Brazil 1:2,500,000 (Medeiros 2025) covers the whole territory"
+      }
+    ],
+    "reescala": [
+      0,
+      15
+    ]
+  },
+  "IRM": {
+    "fontes": [
+      {
+        "path": "${BASE}/ICG_2025/REC_MIN_2025/Ano2025Geral/DEREM_Estado_Arte_Final_Ano2025.shp",
+        "campo": "ICG"
+      }
+    ],
+    "reescala": [
+      0,
+      9
+    ]
+  },
+  "IGQ": {
+    "pontos": [
+      {
+        "path": "${BASE}/2024/Dados/Geoquimica/Geoquimica.shp"
+      },
+      {
+        "path": "${BASE}/ICG_2025/GEOQUIMICA_2025/Amostras_2025.shp"
+      }
+    ],
+    "raio": 100,
+    "unidade_raio": "CELL",
+    "clip": 0.14,
+    "reescala": [
+      0,
+      0.14
+    ]
+  },
+  "IGF": {
+    "aero": {
+      "campo": "ESP_LV_M",
+      "fontes": [
+        {
+          "path": "${BASE}/2024/Dados/DISEGE/aerogeofisica.shp"
+        }
+      ],
+      "reescala": [
+        0,
+        20
+      ]
+    },
+    "grav": {
+      "pontos": [
+        {
+          "path": "${BASE}/2024/Dados/DISEGE/Gravimetria.shp"
+        },
+        {
+          "path": "${BASE}/ICG_2025/GEOFISICA_2025/Grav_2025.shp"
+        }
+      ],
+      "raio": 100,
+      "unidade_raio": "CELL",
+      "clip": 0.024,
+      "reescala": [
+        0,
+        0.024
+      ]
+    },
+    "sismica_hiper_mt": {
+      "sis2d": {
+        "path": "${BASE}/2024/Dados/DISEGE/seismic2D_all.shp",
+        "buffer_m": 5000,
+        "peso": 5
+      },
+      "sis3d": {
+        "path": "${BASE}/2024/Dados/DISEGE/SISMICA_3D.shp",
+        "peso": 5
+      },
+      "hiper": {
+        "path": "${BASE}/2024/Dados/DISEGE/hiperespectral.shp",
+        "peso": 5
+      },
+      "mt": {
+        "pontos": [
+          {
+            "path": "${BASE}/ICG_2025/GEOFISICA_2025/MT_2025.shp"
+          }
+        ],
+        "raio": 50000,
+        "unidade_raio": "MAP",
+        "peso": 5
+      },
+      "reescala": [
+        0,
+        10
+      ]
+    },
+    "pesos": {
+      "aero": 2,
+      "grav": 1,
+      "shm": 1
+    },
+    "reescala": [
+      4,
+      34.6000022888184
+    ]
+  },
+  "ICG": {
+    "pesos": {
+      "IGE": 2,
+      "IIG": 0.5,
+      "IGF": 1,
+      "IGQ": 1,
+      "IRM": 1
+    },
+    "reescala": [
+      5.5182914733887,
+      43.383422851562
+    ]
+  }
+}

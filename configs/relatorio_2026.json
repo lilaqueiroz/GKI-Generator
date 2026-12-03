@@ -1,0 +1,75 @@
+{
+  "titulo": "ICG 2026 – evolução do conhecimento geocientífico em relação ao ano base 2024",
+  "saida": "C:/YOUR_PATH/ICG BR/ICG_2026/ICG_26_resultados",
+  "planilha": "Comparacao_ICG_2024_2025_2026.xlsx",
+  "texto": "Relatorio_ICG_2026.md",
+  "anos": [
+    {
+      "rotulo": "2024",
+      "pasta": "C:/YOUR_PATH/ICG BR/ICG_2026/ICG_26_resultados/ICG_2024_base",
+      "sufixo": "24"
+    },
+    {
+      "rotulo": "2025",
+      "pasta": "C:/YOUR_PATH/ICG BR/ICG_2026/ICG_26_resultados/ICG_2025",
+      "sufixo": "25"
+    },
+    {
+      "rotulo": "2026",
+      "pasta": "C:/YOUR_PATH/ICG BR/ICG_2026/ICG_26_resultados/ICG_2026",
+      "sufixo": "26"
+    }
+  ],
+  "zonas": [
+    {
+      "nome": "UF",
+      "rotulo": "UF",
+      "path": "C:/YOUR_PATH/ICG BR/2024/ICG_2024_V3/ICG_2024_V3.gdb/UF_BR",
+      "campo": "UF"
+    },
+    {
+      "nome": "Provincias_minerais",
+      "rotulo": "Província mineral",
+      "path": "C:/YOUR_PATH/ICG BR/ICG_2026/Provincias_Minerais_Brasil_2026.shp",
+      "campo": "PROV"
+    }
+  ],
+  "parametros": [
+    {
+      "Item": "Ano base",
+      "Valor": "2024 (limiares fixos em todos os anos)"
+    },
+    {
+      "Item": "ICG",
+      "Valor": "2·IGE + 0,5·IIG + IGF + IGQ + IRM; reescala linear 5,5183–43,3834 → 1–10; acima do teto = 10"
+    },
+    {
+      "Item": "IGE",
+      "Valor": "soma de presença por escala (2,5M=1; 1M=1; 500K=2; 250K=3; 100K=4; 50K/25K=5); reescala 0–15"
+    },
+    {
+      "Item": "IIG",
+      "Valor": "Mapas estaduais (1–5) + Geol.-Geofísica 100K (4) + ARIM-NF (4); reescala 0–12 (sem dados novos desde 2024)"
+    },
+    {
+      "Item": "IGF",
+      "Valor": "2·Aero (0–20) + Gravimetria (log10(PD 50 km+1), clip 0,024) + Sísmica 2D/3D, hiperespectral e MT (0–10); reescala 4–34,6"
+    },
+    {
+      "Item": "IGQ",
+      "Valor": "log10(densidade de pontos 50 km + 1), clip 0,14; reescala 0–0,14"
+    },
+    {
+      "Item": "IRM",
+      "Valor": "peso DEREM (campo ICG, 1–9), máximo entre bases; reescala 0–9"
+    },
+    {
+      "Item": "Não regressão",
+      "Valor": "nenhum pixel fica abaixo do valor do ano anterior (índice cumulativo)"
+    }
+  ],
+  "notas": [
+    "Regra de não regressão: cada índice e o ICG de um ano são, pixel a pixel, maiores ou iguais aos do ano anterior.",
+    "IIG mantido igual a 2024: não houve novos produtos de integração geológica em 2025 e 2026."
+  ]
+}

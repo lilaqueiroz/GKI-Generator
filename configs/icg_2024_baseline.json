@@ -1,0 +1,70 @@
+{
+  "_descricao": "GKI 2024 - BASELINE YEAR. Reproduces the 2024 rasters exactly from the raw 2024 data (2024/Dados). The rescale thresholds defined here are the FIXED thresholds used in every following year.",
+  "ano": 2024,
+  "sufixo": "24",
+  "base_dados": "C:/YOUR_PATH/ICG BR",
+  "saida": "${CALC}/saidas/ICG_2024",
+  "nao_regressao": false,
+  "anterior": null,
+
+  "IGE": {
+    "classes": {"2_5M": 1, "1M": 1, "500K": 2, "250K": 3, "100K": 4, "25_50K": 5},
+    "fontes": [
+      {"path": "${BASE}/2024/Dados/Mapeamento_Geologico/mapeamento_geologico.shp", "campo": "ESCALA",
+       "mapa": {"25000": "25_50K", "50000": "25_50K", "100000": "100K", "250000": "250K", "500000": "500K", "1000000": "1M"}}
+    ],
+    "reescala": [0, 15]
+  },
+
+  "IIG": {
+    "fontes": [
+      {"path": "${BASE}/2024/Dados/Integracao_Geologica/Mapas Estaduais/Mapas_Estaduais_Objetos_Geológicos.shp", "campo": "ESCALA",
+       "pesos": {"1:250.000": 5, "1:500.000": 4, "1:1.000.000": 1, "1:400.000": 4, "1:750.000": 2, "1:600.000": 3}},
+      {"path": "${BASE}/2024/Dados/Integracao_Geologica/Folhas geológico-geofísicas/Folhas_Geologico-Geofisicas_100k.shp", "peso": 4},
+      {"path": "${BASE}/2024/Dados/Integracao_Geologica/Interaçõe ARIM_NF/ARIM-NF.shp", "peso": 4}
+    ],
+    "reescala": [0, 12]
+  },
+
+  "IRM": {
+    "fontes": [
+      {"path": "${BASE}/2024/Dados/DEREM_final/DEREM_Estado_Arte_Final.shp", "campo": "ICG", "remap": {"-99999": 0, "0": 1}}
+    ],
+    "reescala": [0, 9]
+  },
+
+  "IGQ": {
+    "pontos": [{"path": "${BASE}/2024/Dados/Geoquimica/Geoquimica.shp"}],
+    "raio": 100, "unidade_raio": "CELL",
+    "clip": 0.14,
+    "reescala": [0, 0.14]
+  },
+
+  "IGF": {
+    "aero": {
+      "campo": "ESP_LV_M",
+      "fontes": [{"path": "${BASE}/2024/Dados/DISEGE/aerogeofisica.shp"}],
+      "reescala": [0, 20]
+    },
+    "grav": {
+      "pontos": [{"path": "${BASE}/2024/Dados/DISEGE/Gravimetria.shp"}],
+      "raio": 100, "unidade_raio": "CELL",
+      "clip": 0.024,
+      "reescala": [0, 0.024]
+    },
+    "sismica_hiper_mt": {
+      "sis2d": {"path": "${BASE}/2024/Dados/DISEGE/seismic2D_all.shp", "buffer_m": 5000, "peso": 5},
+      "sis3d": {"path": "${BASE}/2024/Dados/DISEGE/SISMICA_3D.shp", "peso": 5},
+      "hiper": {"path": "${BASE}/2024/Dados/DISEGE/hiperespectral.shp", "peso": 5},
+      "mt": null,
+      "reescala": [0, 10]
+    },
+    "pesos": {"aero": 2, "grav": 1, "shm": 1},
+    "reescala": [4, 34.6000022888184]
+  },
+
+  "ICG": {
+    "pesos": {"IGE": 2, "IIG": 0.5, "IGF": 1, "IGQ": 1, "IRM": 1},
+    "reescala": [5.5182914733887, 43.383422851562]
+  }
+}
